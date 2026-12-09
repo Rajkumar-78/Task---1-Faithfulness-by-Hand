@@ -1,0 +1,16 @@
+answer_id,question,claim,provisional_status,review_required
+Q1,What is RAG?,RAG combines retrieval and generation.,supported,REVIEW_MANUALLY
+Q1,What is RAG?,It retrieves relevant documents before generating an answer.,supported,REVIEW_MANUALLY
+Q2,Why use chunking?,Chunking splits long documents into smaller pieces.,supported,REVIEW_MANUALLY
+Q2,Why use chunking?,This improves retrieval relevance.,not_supported,REVIEW_MANUALLY
+Q3,What is an embedding?,An embedding is a vector representation of text.,supported,REVIEW_MANUALLY
+Q3,What is an embedding?,It always has 768 dimensions.,not_supported,REVIEW_MANUALLY
+Q4,What is top-k retrieval?,Top-k retrieval returns the k most relevant results.,supported,REVIEW_MANUALLY
+Q4,What is top-k retrieval?,It guarantees the correct answer is included.,not_supported,REVIEW_MANUALLY
+Q5,What is metadata filtering?,Metadata filtering narrows retrieval using fields such as source or document type.,supported,REVIEW_MANUALLY
+Q6,What does reranking do?,Reranking reorders retrieved passages using a second scoring model.,not_supported,REVIEW_MANUALLY
+Q6,What does reranking do?,It always improves accuracy.,not_supported,REVIEW_MANUALLY
+Q7,What is faithfulness?,Faithfulness measures whether answer claims are supported by retrieved context.,supported,REVIEW_MANUALLY
+Q7,What is faithfulness?,It is the same as factual correctness.,not_supported,REVIEW_MANUALLY
+Q8,What is a vector database?,A vector database stores vectors and supports similarity search.,supported,REVIEW_MANUALLY
+Q8,What is a vector database?,It replaces the need for source documents.,not_supported,REVIEW_MANUALLY
